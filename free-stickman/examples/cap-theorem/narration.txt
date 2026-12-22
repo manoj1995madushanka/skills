@@ -1,0 +1,10 @@
+Your bank app says ten dollars. The ATM says twenty. Which one do you trust?
+Both read copies of the same account, kept on two servers. Normally, change one and the other follows.
+Then the cable between them breaks. That's a network partition.
+You deposit ten dollars at server one. Now it says twenty. Server two never hears, so it still says ten.
+Now ask server two for your balance. It has two choices.
+It can say, "Try again later." No answer, but never a wrong one. That's choosing consistency.
+Or it can answer right now: ten. A reply, but an old one. That's choosing availability.
+While the cable is broken, you can't guarantee both. That's the CAP theorem.
+So ask what hurts more. For payments, a wrong number. So wait. For a social feed, silence. So show older posts.
+Once the cable is fixed, the copies catch up, and you can have both again.
